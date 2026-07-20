@@ -14,9 +14,9 @@ Actualmente continúo fortaleciendo mis conocimientos en desarrollo Frontend mod
 
 ---
 
-## 🚀 Enfoque de Desarrollo
+## Enfoque de Desarrollo
 
-### 📋 Spec Driven Development (SDD)
+### Spec Driven Development (SDD)
 
 Trabajo bajo un enfoque guiado por especificaciones técnicas donde cada funcionalidad nace a partir de requerimientos claramente definidos antes de escribir una sola línea de código.
 
@@ -30,7 +30,7 @@ Este enfoque me permite:
 
 ---
 
-## 🤖 Desarrollo de Software Potenciado por IA
+## Desarrollo de Software Potenciado por IA
 
 Integro Inteligencia Artificial como parte del proceso de ingeniería de software, utilizando modelos especializados para acelerar distintas etapas del desarrollo.
 
@@ -51,9 +51,9 @@ Mi flujo de trabajo incluye:
 
 ---
 
-# 💼 Experiencia Profesional
+# Experiencia Profesional
 
-### 🚀 Selene — Plataforma de Asistente Inteligente con IA
+### Selene — Plataforma de Asistente Inteligente con IA
 
 **Desarrollador Full Stack**
 
@@ -66,7 +66,7 @@ Mi flujo de trabajo incluye:
 
 ---
 
-### 🏢 Promoambiental Distrito S.A.S.
+### Promoambiental Distrito S.A.S.
 
 **Desarrollador de Software**
 
@@ -82,7 +82,7 @@ Principales responsabilidades:
 
 ---
 
-# 🛠️ Stack Tecnológico
+# Stack Tecnológico
 
 ## Frontend
 
@@ -109,7 +109,7 @@ Principales responsabilidades:
 
 ---
 
-# 🎯 Especialización
+# Especialización
 
 - Desarrollo Frontend con React.
 - Desarrollo de aplicaciones Full Stack.
